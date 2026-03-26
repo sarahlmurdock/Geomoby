@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GeoMoby</string>
+    <string name="start">Start Scanning</string>
+    <string name="stop">Stop Scanning</string>
+    <string name="unknown_device">Unknown Device</string>
+    <string name="dbm">%1$d dBm</string>
+    <string name="permissions_are_not_granted_so_no_devices_can_be_displayed">Permissions are not granted so no devices can be displayed</string>
+    <string name="uuid">UUID</string>
+    <string name="major">Major</string>
+    <string name="minor">Minor</string>
+    <string name="dash">-</string>
+    <string name="no_devices_found_you_may_need_to_press_start_scanning">No Devices Found. You may need to press Start Scanning</string>
+    <string name="disable_filtering">Disable Filtering</string>
+    <string name="enable_filtering">Enable Filtering</string>
+</resources>
